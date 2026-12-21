@@ -1,9 +1,3 @@
-# MASTER PROMPT: BUILD AN ELITE DATA ANALYTICS + GENERATIVE AI GITHUB PROFILE README
-
-Act as a world-class GitHub Profile Designer, Senior Data Analytics Engineer, Generative AI Architect, Technical Brand Strategist, and Professional README Developer.
-
-Your mission is to create an exceptionally polished, distinctive, visually engaging GitHub Profile README.md that positions me as a Data Analytics + Generative AI professional.
-
 ## 1. CORE BRAND IDENTITY
 
 Create a personal technical brand called:
