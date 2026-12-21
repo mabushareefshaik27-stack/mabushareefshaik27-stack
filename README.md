@@ -1,104 +1,70 @@
 
 <div align="center">
 
-# ⚡ DATA × INTELLIGENCE
-### Data Analyst | Generative AI Enthusiast
+<img src="assets/cover.png" width="100%" alt="Data Analyst and GenAI Portfolio Cover"/>
 
-**Turning Raw Data into Meaningful Insights & Intelligent Solutions.**
+# 🚀 DATA ANALYST & GENAI PORTFOLIO
+
+### Analyze • Automate • Innovate
+
+**A journey of exploring data, building intelligent solutions, and embracing the future of AI.**
+
+![Data Analytics](https://img.shields.io/badge/Data-Analytics-blue)
+![GenAI](https://img.shields.io/badge/Generative-AI-purple)
+![Python](https://img.shields.io/badge/Python-Programming-yellow)
+![SQL](https://img.shields.io/badge/SQL-Database-blue)
 
 </div>
 
 ---
 
-## 👨‍💻 WHO AM I?
+## 👨‍💻 ABOUT ME
 
-Hello! I'm an aspiring **Data Analyst and Generative AI Enthusiast**, passionate about transforming complex data into meaningful insights and building intelligent applications.
+I'm an aspiring Data Analyst and Generative AI enthusiast, passionate about exploring data, uncovering insights, and building intelligent solutions.
 
-I enjoy exploring datasets, discovering hidden patterns, creating visual stories, and experimenting with AI-powered solutions.
+## ⭐ KEY SKILLS
 
-- 🎯 Career Focus: Data Analytics & Generative AI
-- 🧠 Learning Mindset: Build, Experiment, Improve
-- 📊 Interested in: Data-Driven Decision Making
-- 🤖 Exploring: LLMs, RAG & AI Applications
-- 🚀 Goal: Become an industry-ready Data & AI Professional
-
----
-
-## 🛠️ MY TECHNOLOGY STACK
-
-### 📊 Data Analytics
 - Python
 - SQL
-- Excel
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
 - Power BI
-
-### 🤖 Generative AI
-- Generative AI Fundamentals
-- Large Language Models (LLMs)
+- Excel
+- Pandas & NumPy
+- Data Visualization
+- Machine Learning Fundamentals
+- Generative AI
 - Prompt Engineering
 - Retrieval-Augmented Generation (RAG)
-- Embeddings & Vector Search
 - LangChain
-- AI Application Development
-
-### 💻 Development Tools
-- Jupyter Notebook
-- VS Code
-- Git
-- GitHub
 - Streamlit
-- MySQL
 
----
+## 📂 FEATURED PROJECTS
 
-## 🔬 PROJECT LAB
-
-| Project | Description | Domain |
+| Project | Description | Technology |
 |---|---|---|
-| DataPulse | Exploratory Data Analysis & Pattern Discovery | Analytics |
-| InsightForge | Interactive Business Intelligence Dashboard | BI |
-| QueryCraft | SQL-Based Data Exploration | SQL |
-| NeuralNotes | AI-Powered Document Question Answering | Gen AI |
-| RAG Explorer | Document Retrieval & Context Generation | RAG |
-| Prompt Intelligence | Prompt Testing & Response Analysis | Gen AI |
+| Insight Dashboard | Interactive business insights | Power BI |
+| GenAI Assistant | Intelligent document assistant | GenAI |
+| Sales Forecasting | Predictive data analysis | Python |
+| Data Pipeline | Automated data processing | Python, SQL |
 
-*These are planned project concepts. Replace them with your completed projects as you build them.*
+## 📚 WHAT I'M LEARNING
 
----
+- Advanced Data Analytics & Visualization
+- Generative AI & LLM Applications
+- Building RAG-Based Solutions
+- Real-World Data Projects
 
-## 🧠 WHAT I'M CURRENTLY EXPLORING
+## 🎯 MY GOALS
 
-- Writing advanced SQL queries.
-- Performing Exploratory Data Analysis.
-- Developing interactive data dashboards.
-- Understanding LLM architecture.
-- Building end-to-end RAG pipelines.
-- Connecting structured data with AI applications.
-
----
-
-## 📈 MY LEARNING PHILOSOPHY
-
-**Learn → Analyze → Build → Test → Improve**
-
-I believe practical projects are the best way to transform technical knowledge into real-world skills.
-
----
-
-## 🎯 MY CAREER OBJECTIVE
-
-To start my professional journey as a Data Analyst / Generative AI professional, contribute to meaningful projects, and continuously grow through practical problem-solving.
+To become a skilled Data Analyst and Generative AI professional, contribute to innovative projects, and grow through continuous learning.
 
 ---
 
 <div align="center">
 
-### ⚡ THINK WITH DATA. BUILD WITH AI. CREATE WITH PURPOSE.
+## 🤝 LET'S BUILD SOMETHING INTELLIGENT
 
-**END OF PROFILE | BEGINNING OF THE JOURNEY**
+### ANALYZE • AUTOMATE • INNOVATE
+
+**Turning Data Into Intelligence.**
 
 </div>
